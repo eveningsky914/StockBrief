@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/stockbrief?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true
+    username: ${STOCKBRIEF_DB_USER}
+    password: ${STOCKBRIEF_DB_PASSWORD}
+  sql:
+    init:
+      mode: never
